@@ -1,2 +1,1 @@
-# python
-Beginner friendly Python scripts for learning
+print("HELLO, Python World")
